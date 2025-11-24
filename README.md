@@ -1,4 +1,4 @@
 # Master en Data Science
 
-Welcome to the information about the **Data Science Master** that I will be taking soon.
+Information about the **Data Science Master** I'm taking.
 
